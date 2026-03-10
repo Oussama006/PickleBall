@@ -1,0 +1,22 @@
+{
+  "name": "Pickleball Quest",
+  "short_name": "Pickleball",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2E86AB",
+  "description": "Aprèn a jugar a pickleball tot jugant",
+"icons": [
+  {
+    "src": "/icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "/icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
+}
